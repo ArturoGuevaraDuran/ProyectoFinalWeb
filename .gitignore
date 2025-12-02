@@ -1,0 +1,15 @@
+# Frontend (Angular)
+dev-sistema-escolar-webapp/node_modules/
+dev-sistema-escolar-webapp/dist/
+dev-sistema-escolar-webapp/.angular/
+
+# Backend (Django/Python)
+dev_sistema_escolar_api/__pycache__/
+dev_sistema_escolar_api/venv/
+dev_sistema_escolar_api/env/
+*.pyc
+db.sqlite3
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
